@@ -1,4 +1,4 @@
-# Trellix (trellix)
+# Trellix
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,386 +66,228 @@
 
 Trellix is a cybersecurity company that delivers comprehensive, open, and native extended detection and response (XDR) platform. The company provides threat detection, investigation, and response capabilities across endpoints, networks, data, and cloud environments.
 
-**APIs.json:** [https://www.trellix.com](https://www.trellix.com)
+**Areas:** Cloud Security · Cybersecurity · Endpoint Security · Threat Detection · Threat Intelligence · XDR
 
-## Tags
+## Trellix on APIs.io
 
-- Cloud Security
-- Cybersecurity
-- Endpoint Security
-- Threat Detection
-- Threat Intelligence
-- XDR
+Everything profiled for Trellix is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trellix/](https://apis.io/providers/trellix/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (27)
 
-- **Created:** 2024
-- **Modified:** 2026-05-19
+- [Trellix ePO API](https://apis.io/apis/trellix/trellix-epo-api/) — McAfee ePolicy Orchestrator (ePO) REST API for centralized security management, policy enforcement, and reporting across the enterprise.
+- [Trellix ePO SaaS API](https://apis.io/apis/trellix/trellix-epo-saas-api/) — The Trellix ePO SaaS API provides cloud-based access to ePolicy Orchestrator management capabilities. It enables programmatic control of devices, events,…
+- [Trellix Insights API](https://apis.io/apis/trellix/trellix-insights-api/) — API for accessing threat intelligence, security analytics, and insights from the Trellix threat research platform. Provides investigation of indicators of…
+- [Trellix EDR API](https://apis.io/apis/trellix/trellix-edr-api/) — Endpoint Detection and Response API for advanced threat hunting, investigation, and automated response capabilities. The EDR API supports querying threat…
+- [Trellix Data Exchange Layer (DXL) API](https://apis.io/apis/trellix/trellix-data-exchange-layer-dxl-api/) — Messaging fabric API that enables real-time communication between security tools and data sharing across the security ecosystem. OpenDXL provides client…
+- [Trellix Endpoint Security (HX) API](https://apis.io/apis/trellix/trellix-endpoint-security-hx-api/) — REST API for the Trellix Endpoint Security (HX) platform, formerly FireEye HX. Provides programmatic access to endpoint information, acquisitions, alerts,…
+- [Trellix Data Loss Prevention (DLP) API](https://apis.io/apis/trellix/trellix-data-loss-prevention-dlp-api/) — REST API for Trellix Data Loss Prevention Endpoint that enables programmatic management of DLP policies, retrieval and analysis of data loss incidents, and…
+- [Trellix Email Security Cloud API](https://apis.io/apis/trellix/trellix-email-security-cloud-api/) — RESTful API for Trellix Email Security Cloud (formerly FireEye ETP) providing custom integration capabilities for advanced threat detection in email.…
+- [Trellix Helix API](https://apis.io/apis/trellix/trellix-helix-api/) — API for the Trellix Helix security operations platform that integrates security controls from Trellix and over 500 third-party sources to create…
+- [Trellix Intelligent Sandbox API](https://apis.io/apis/trellix/trellix-intelligent-sandbox-api/) — REST API for Trellix Intelligent Sandbox (formerly Advanced Threat Defense) that enables automated submission and analysis of files and URLs in a sandboxed…
+- [Trellix Threat Intelligence Exchange (TIE) API](https://apis.io/apis/trellix/trellix-threat-intelligence-exchange-tie-api/) — API for Trellix Threat Intelligence Exchange which acts as a reputation broker enabling real-time sharing of threat intelligence from global and local…
+- [Trellix IOC (Indicators of Compromise) API](https://apis.io/apis/trellix/trellix-ioc-indicators-of-compromise-api/) — REST API interface for managing indicators of compromise within the Trellix security platform. Enables uploading, querying, and managing IOCs including file…
+- [Trellix Detection as a Service API](https://apis.io/apis/trellix/trellix-detection-as-a-service-api/) — API-driven malware detection service that leverages the Trellix Multi-Vector Virtual Execution (MVX) engine and multiple dynamic machine learning, AI, and…
+- [Trellix API Explorer](https://apis.io/apis/trellix/trellix-api-explorer/) — Interactive API documentation and testing tool for Trellix security products formerly under the FireEye brand. Provides a web-based interface for exploring…
+- [Trellix Action History API](https://apis.io/apis/trellix/trellix-action-history-api/) — Retrieve the history of response actions executed on managed endpoints through the EDR platform.
+- [Trellix Affected Hosts API](https://apis.io/apis/trellix/trellix-affected-hosts-api/) — Query detection counts, severity rankings, and first detection timestamps for systems affected by threats.
+- [Trellix Alerts API](https://apis.io/apis/trellix/trellix-alerts-api/) — Access discrete detection alerts containing process, user, and host context with trace identifiers and severity scores.
+- [Trellix Detections API](https://apis.io/apis/trellix/trellix-detections-api/) — Retrieve individual detection events with process names, command lines, hash identifiers, and domain information.
+- [Trellix Devices API](https://apis.io/apis/trellix/trellix-devices-api/) — Manage and query endpoint devices registered in ePO SaaS, including device attributes, agent status, and system information.
+- [Trellix Epo API](https://apis.io/apis/trellix/trellix-epo-api/) — The Epo API from Trellix — 2 operation(s) for epo.
+- [Trellix Events API](https://apis.io/apis/trellix/trellix-events-api/) — Retrieve threat events and security incidents detected across managed endpoints. Events have a 3-day retention period.
+- [Trellix Groups API](https://apis.io/apis/trellix/trellix-groups-api/) — Manage device groups and organizational hierarchy within the ePO SaaS console.
+- [Trellix Queries API](https://apis.io/apis/trellix/trellix-queries-api/) — Execute and manage saved queries against the ePO SaaS data store for reporting and analysis.
+- [Trellix Reactions API](https://apis.io/apis/trellix/trellix-reactions-api/) — Execute response actions on endpoints such as killing processes, quarantining files, or isolating hosts.
+- [Trellix Response Actions API](https://apis.io/apis/trellix/trellix-response-actions-api/) — Trigger automated response actions on managed endpoints, including policy enforcement and remediation tasks.
+- [Trellix Searches API](https://apis.io/apis/trellix/trellix-searches-api/) — Execute real-time searches across managed endpoints to hunt for indicators of compromise and suspicious activity.
+- [Trellix Threats API](https://apis.io/apis/trellix/trellix-threats-api/) — Query aggregated threat intelligence including threat names, severity rankings, SHA256 hashes, and MITRE ATT&CK mappings.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
 
-## APIs
+- [Trellix Agentic Access](https://apis.io/agentic-access/trellix/trellix-agentic-access/)
 
-### Trellix ePO API
+#### JSON Schema (18)
 
-McAfee ePolicy Orchestrator (ePO) REST API for centralized security management, policy enforcement, and reporting across the enterprise.
+The data models the API reads and writes.
 
-- **Human URL:** [https://docs.trellix.com/bundle/epolicy-orchestrator](https://docs.trellix.com/bundle/epolicy-orchestrator)
-- **Base URL:** `https://your-epo-server:8443/remote`
+- [ActionHistoryEntry](https://apis.io/schemas/trellix/trellix-actionhistoryentry/)
+- [AffectedHost](https://apis.io/schemas/trellix/trellix-affectedhost/)
+- [Alert](https://apis.io/schemas/trellix/trellix-alert/)
+- [Detection](https://apis.io/schemas/trellix/trellix-detection/)
+- [Trellix Device](https://apis.io/schemas/trellix/trellix-device/)
+- [Event](https://apis.io/schemas/trellix/trellix-event/)
+- [Group](https://apis.io/schemas/trellix/trellix-group/)
+- [PaginationMeta](https://apis.io/schemas/trellix/trellix-paginationmeta/)
+- [Query](https://apis.io/schemas/trellix/trellix-query/)
+- [Reaction](https://apis.io/schemas/trellix/trellix-reaction/)
+- [ReactionCreate](https://apis.io/schemas/trellix/trellix-reactioncreate/)
+- [ResponseAction](https://apis.io/schemas/trellix/trellix-responseaction/)
+- [ResponseActionCreate](https://apis.io/schemas/trellix/trellix-responseactioncreate/)
+- [Search](https://apis.io/schemas/trellix/trellix-search/)
+- [SearchCreate](https://apis.io/schemas/trellix/trellix-searchcreate/)
+- [Tag](https://apis.io/schemas/trellix/trellix-tag/)
+- [TagCreate](https://apis.io/schemas/trellix/trellix-tagcreate/)
+- [Trellix Threat](https://apis.io/schemas/trellix/trellix-threat/)
 
-#### Tags
+#### JSON Structure (2)
 
-- Endpoint Management
-- Enterprise Security
-- Policy Orchestration
-- Security Management
+Data models expressed in JSON Structure.
 
-#### Properties
+- [Trellix Structure](https://apis.io/json-structure/trellix/trellix-structure/)
+- [Trellix Threat Structure](https://apis.io/json-structure/trellix/trellix-threat-structure/)
 
-- [Documentation](https://docs.trellix.com/bundle/epolicy-orchestrator)
-- [Authentication](https://developer.manage.trellix.com/mvision/docs/umam)
-- [Getting Started](https://developer.manage.trellix.com/mvision/docs/uma)
-- [API Reference](https://developer.manage.trellix.com/mvision/apis/v2-devices)
-- [Postman Collection](collections/trellix-edr.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-edr.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/trellix-epo-saas.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-epo-saas.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### JSON-LD (1)
 
-### Trellix ePO SaaS API
+Linked-data contexts for the provider's vocabulary.
 
-The Trellix ePO SaaS API provides cloud-based access to ePolicy Orchestrator management capabilities. It enables programmatic control of devices, events, tags, queries, and response actions through the Trellix cloud management platform.
+- [Trellix Context](https://apis.io/jsonld/trellix/trellix-context/)
 
-- **Human URL:** [https://docs.trellix.com/bundle/epolicy-orchestrator-saas-product-guide](https://docs.trellix.com/bundle/epolicy-orchestrator-saas-product-guide)
-- **Base URL:** `https://api.manage.trellix.com`
+#### Vocabulary (1)
 
-#### Tags
+The provider's domain terms, defined.
 
-- Cloud Management
-- Endpoint Management
-- SaaS
-- Security Management
+- [Trellix Vocabulary](https://apis.io/vocabularies/trellix/trellix-vocabulary/)
 
-#### Properties
+#### Examples (1)
 
-- [Documentation](https://docs.trellix.com/bundle/epolicy-orchestrator-saas-product-guide)
-- [Authentication](https://developer.manage.trellix.com/mvision/docs/umam)
-- [Getting Started](https://developer.manage.trellix.com/mvision/docs/uma)
-- [Postman Collection](collections/trellix-edr.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-edr.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/trellix-epo-saas.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-epo-saas.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Example requests and responses.
 
-### Trellix Insights API
+- [Trellix List Threats Example](https://apis.io/examples/trellix/trellix-list-threats-example/)
 
-API for accessing threat intelligence, security analytics, and insights from the Trellix threat research platform. Provides investigation of indicators of compromise, campaign tracking, and prioritized threat intelligence for security operations.
+#### Collections (28)
 
-- **Human URL:** [https://docs.trellix.com/bundle/trellix-insights-product-guide](https://docs.trellix.com/bundle/trellix-insights-product-guide)
-- **Base URL:** `https://api.manage.trellix.com`
+Postman and Open Collection request collections.
 
-#### Tags
+- [Trellix EDR Action History API](https://apis.io/collections/trellix/open-trellix-action-history-api/)
+- [Trellix EDR Action History Affected Hosts API](https://apis.io/collections/trellix/open-trellix-affected-hosts-api/)
+- [Trellix EDR Action History Alerts API](https://apis.io/collections/trellix/open-trellix-alerts-api/)
+- [Trellix EDR Action History Detections API](https://apis.io/collections/trellix/open-trellix-detections-api/)
+- [Trellix EDR Action History Devices API](https://apis.io/collections/trellix/open-trellix-devices-api/)
+- [Trellix EDR API](https://apis.io/collections/trellix/open-trellix-edr/)
+- [Trellix EDR Action History Epo API](https://apis.io/collections/trellix/open-trellix-epo-api/)
+- [Trellix ePO SaaS API](https://apis.io/collections/trellix/open-trellix-epo-saas/)
+- [Trellix EDR Action History Events API](https://apis.io/collections/trellix/open-trellix-events-api/)
+- [Trellix EDR Action History Groups API](https://apis.io/collections/trellix/open-trellix-groups-api/)
+- [Trellix EDR Action History Queries API](https://apis.io/collections/trellix/open-trellix-queries-api/)
+- [Trellix EDR Action History Reactions API](https://apis.io/collections/trellix/open-trellix-reactions-api/)
+- [Trellix EDR Action History Response Actions API](https://apis.io/collections/trellix/open-trellix-response-actions-api/)
+- [Trellix EDR Action History Searches API](https://apis.io/collections/trellix/open-trellix-searches-api/)
+- [Trellix EDR Action History Threats API](https://apis.io/collections/trellix/open-trellix-threats-api/)
+- [Trellix EDR Action History API](https://apis.io/collections/trellix/postman-trellix-action-history-api/)
+- [Trellix EDR Action History Affected Hosts API](https://apis.io/collections/trellix/postman-trellix-affected-hosts-api/)
+- [Trellix EDR Action History Alerts API](https://apis.io/collections/trellix/postman-trellix-alerts-api/)
+- [Trellix EDR Action History Detections API](https://apis.io/collections/trellix/postman-trellix-detections-api/)
+- [Trellix EDR Action History Devices API](https://apis.io/collections/trellix/postman-trellix-devices-api/)
+- [Trellix EDR Action History Epo API](https://apis.io/collections/trellix/postman-trellix-epo-api/)
+- [Trellix EDR Action History Events API](https://apis.io/collections/trellix/postman-trellix-events-api/)
+- [Trellix EDR Action History Groups API](https://apis.io/collections/trellix/postman-trellix-groups-api/)
+- [Trellix EDR Action History Queries API](https://apis.io/collections/trellix/postman-trellix-queries-api/)
+- [Trellix EDR Action History Reactions API](https://apis.io/collections/trellix/postman-trellix-reactions-api/)
+- …and 3 more published on APIs.io
 
-- Analytics
-- Security Insights
-- Threat Intelligence
-- Threat Research
+#### Governance rules (2)
 
-#### Properties
+Spectral rulesets for the provider's contracts.
 
-- [Documentation](https://docs.trellix.com/bundle/trellix-insights-product-guide)
-- [API Reference](https://docs.trellix.com/bundle/trellix-insights-product-guide/page/UUID-e5e4730b-ac74-d923-f691-168ea880e3cd.html)
-- [Postman Collection](collections/trellix-edr.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-edr.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/trellix-epo-saas.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-epo-saas.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Trellix — jsonschema rules](https://apis.io/rules/trellix/trellix-jsonschema-spectral-rules/)
+- [Trellix API Rules](https://apis.io/rules/trellix/trellix-spectral-rules/)
 
-### Trellix EDR API
+#### Security (2)
 
-Endpoint Detection and Response API for advanced threat hunting, investigation, and automated response capabilities. The EDR API supports querying threat data, searching devices, retrieving action history, and executing real-time search and response actions across managed endpoints.
+Authentication, trust centre, and vulnerability disclosure.
 
-- **Human URL:** [https://docs.trellix.com/bundle/mvision-endpoint-detection-and-response-product-guide](https://docs.trellix.com/bundle/mvision-endpoint-detection-and-response-product-guide)
-- **Base URL:** `https://api.manage.trellix.com`
+- [Trellix Authentication](https://apis.io/security/trellix/trellix-authentication/)
+- [Trellix Domain Security](https://apis.io/security/trellix/trellix-domain-security/)
 
-#### Tags
+#### Plans and pricing (1)
 
-- Endpoint Detection
-- Forensics
-- Incident Response
-- Threat Hunting
+Published plans, tiers and prices.
 
-#### Properties
+- [Trellix Plans Pricing](https://apis.io/plans/trellix/trellix-plans-pricing/)
 
-- [Documentation](https://docs.trellix.com/bundle/mvision-endpoint-detection-and-response-product-guide)
-- [API Reference](https://docs.trellix.com/bundle/mvision-endpoint-detection-and-response-product-guide/page/UUID-d4602e2b-5adc-bdb4-c8cf-163997d5cd6e.html)
-- [Authentication](https://developer.manage.trellix.com/mvision/docs/umam)
-- [GitHub Repository](https://github.com/trellix-enterprise/EDR-Integration-Scripts)
-- [Postman Collection](collections/trellix-edr.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-edr.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/trellix-epo-saas.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-epo-saas.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Rate limits (1)
 
-### Trellix Data Exchange Layer (DXL) API
+Published request limits.
 
-Messaging fabric API that enables real-time communication between security tools and data sharing across the security ecosystem. OpenDXL provides client libraries in Python, JavaScript, and Java for integrating applications with the DXL message bus, enabling automated threat response and security tool orchestration.
+- [Trellix Rate Limits](https://apis.io/rate-limits/trellix/trellix-rate-limits/)
 
-- **Human URL:** [https://opendxl.github.io/](https://opendxl.github.io/)
-- **Base URL:** `https://dxl.trellix.com`
+#### FinOps (1)
 
-#### Tags
+What the API costs to run, by operation.
 
-- Automation
-- Data Exchange
-- Integration
-- Messaging
+- [Trellix Finops](https://apis.io/finops/trellix/trellix-finops/)
 
-#### Properties
+## Where to find this API
 
-- [Documentation](https://opendxl.github.io/)
-- [GitHub Organization](https://github.com/opendxl)
-- [S D Ks](https://opendxl.github.io/opendxl-client-python/)
-- [Postman Collection](collections/trellix-edr.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-edr.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/trellix-epo-saas.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-epo-saas.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-### Trellix Endpoint Security (HX) API
-
-REST API for the Trellix Endpoint Security (HX) platform, formerly FireEye HX. Provides programmatic access to endpoint information, acquisitions, alerts, indicators, conditions, and containment operations. Uses role-based access control with api_admin and api_analyst user roles.
-
-- **Human URL:** [https://docs.trellix.com/bundle/hx_api_2020-2/page/UUID-973bb2b7-aeba-2ea1-afb9-7d20b136d3f6.html](https://docs.trellix.com/bundle/hx_api_2020-2/page/UUID-973bb2b7-aeba-2ea1-afb9-7d20b136d3f6.html)
-- **Base URL:** `https://{hx-appliance}/hx/api/v3`
-
-#### Tags
-
-- Containment
-- Endpoint Security
-- Incident Response
-- Threat Detection
-
-#### Properties
-
-- [Documentation](https://docs.trellix.com/bundle/hx_api_2020-2/page/UUID-973bb2b7-aeba-2ea1-afb9-7d20b136d3f6.html)
-- [API Reference](https://docs.trellix.com/bundle/hx_api_2020-2/page/UUID-33b4d7e3-a428-5137-d583-d40753483fbe.html)
-- [Getting Started](https://docs.trellix.com/bundle/api_1-0-0_ug/page/api-documentation-module-home-page/using-the-endpoint-security-apis.html)
-- [Postman Collection](collections/trellix-edr.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-edr.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/trellix-epo-saas.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-epo-saas.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Trellix Data Loss Prevention (DLP) API
-
-REST API for Trellix Data Loss Prevention Endpoint that enables programmatic management of DLP policies, retrieval and analysis of data loss incidents, and integration with cloud gateways. Supports applying DLP policies, querying incident IDs for data-in-use and data-in-motion events, and retrieving incident details.
-
-- **Human URL:** [https://docs.trellix.com/bundle/data-loss-prevention-landing-page/page/UUID-d99a9913-80b8-d1b9-e030-9186ad9648ff.html](https://docs.trellix.com/bundle/data-loss-prevention-landing-page/page/UUID-d99a9913-80b8-d1b9-e030-9186ad9648ff.html)
-- **Base URL:** `https://{epo-server}:8443`
-
-#### Tags
-
-- Compliance
-- Data Loss Prevention
-- Data Protection
-- Incident Management
-
-#### Properties
-
-- [Documentation](https://docs.trellix.com/bundle/data-loss-prevention-landing-page/page/UUID-d99a9913-80b8-d1b9-e030-9186ad9648ff.html)
-- [API Reference](https://docs.trellix.com/bundle/data-loss-prevention-11.11.x-product-guide/page/UUID-fde8c193-c95f-0f3c-2ccf-926691ea31d8.html)
-- [Postman Collection](collections/trellix-edr.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-edr.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/trellix-epo-saas.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-epo-saas.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Trellix Email Security Cloud API
-
-RESTful API for Trellix Email Security Cloud (formerly FireEye ETP) providing custom integration capabilities for advanced threat detection in email. Supports APIs for querying advanced threats, email trace, and quarantine management operations.
-
-- **Human URL:** [https://docs.trellix.com/bundle/fe-email-cloud-landing/page/UUID-aa9b8905-c585-0327-7f24-f66ea402d3b6.html](https://docs.trellix.com/bundle/fe-email-cloud-landing/page/UUID-aa9b8905-c585-0327-7f24-f66ea402d3b6.html)
-- **Base URL:** `https://etp.us.fireeye.com/api/v1`
-
-#### Tags
-
-- Cloud Security
-- Email Security
-- Quarantine
-- Threat Detection
-
-#### Properties
-
-- [Documentation](https://docs.trellix.com/bundle/fe-email-cloud-landing/page/UUID-aa9b8905-c585-0327-7f24-f66ea402d3b6.html)
-- [API Reference](https://docs.trellix.com/bundle/etp_api/page/UUID-30726aa3-e420-6f62-6b84-6ad0bdace483.html)
-- [Postman Collection](collections/trellix-edr.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-edr.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/trellix-epo-saas.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-epo-saas.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Trellix Helix API
-
-API for the Trellix Helix security operations platform that integrates security controls from Trellix and over 500 third-party sources to create multi-vector threat detections and AI-guided responses. The Helix API supports querying alerts, managing cases, searching events, and automating security operations workflows.
-
-- **Human URL:** [https://www.trellix.com/products/helix/](https://www.trellix.com/products/helix/)
-- **Base URL:** `https://apps.fireeye.com/helix/api/v3`
-
-#### Tags
-
-- Security Operations
-- SIEM
-- SOAR
-- Threat Detection
-
-#### Properties
-
-- [Documentation](https://docs.trellix.com/bundle/helix_pg/page/UUID-889d9be0-0cc8-3ab3-cdb3-9aab24208509.html)
-- [API Reference](https://docs.trellix.com/bundle/helix_pg/page/UUID-1fa29a61-f2d5-601e-dd27-e72f93627e59.html)
-- [Postman Collection](collections/trellix-edr.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-edr.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/trellix-epo-saas.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-epo-saas.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Trellix Intelligent Sandbox API
-
-REST API for Trellix Intelligent Sandbox (formerly Advanced Threat Defense) that enables automated submission and analysis of files and URLs in a sandboxed environment. Supports file submission, analysis status queries, and report retrieval for malware detection and threat analysis.
-
-- **Human URL:** [https://docs.trellix.com/bundle/trellix-intelligent-sandbox-5.0.x-api-reference-guide/page/GUID-F600CDC5-827A-4435-BD37-E0DF91810AB1.html](https://docs.trellix.com/bundle/trellix-intelligent-sandbox-5.0.x-api-reference-guide/page/GUID-F600CDC5-827A-4435-BD37-E0DF91810AB1.html)
-- **Base URL:** `https://{sandbox-server}/php`
-
-#### Tags
-
-- File Analysis
-- Malware Analysis
-- Sandbox
-- Threat Detection
-
-#### Properties
-
-- [Documentation](https://docs.trellix.com/bundle/trellix-intelligent-sandbox-5.0.x-api-reference-guide/page/GUID-F600CDC5-827A-4435-BD37-E0DF91810AB1.html)
-- [GitHub Repository](https://github.com/trellix-opensource/intelligent-sandbox-api)
-- [Postman Collection](collections/trellix-edr.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-edr.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/trellix-epo-saas.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-epo-saas.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Trellix Threat Intelligence Exchange (TIE) API
-
-API for Trellix Threat Intelligence Exchange which acts as a reputation broker enabling real-time sharing of threat intelligence from global and local sources across the security ecosystem via the Data Exchange Layer. The TIE API allows querying file and certificate reputations, setting local reputations, and receiving reputation change notifications.
-
-- **Human URL:** [https://docs.trellix.com/bundle/threat-intelligence-exchange-3.0.x-product-guide](https://docs.trellix.com/bundle/threat-intelligence-exchange-3.0.x-product-guide)
-- **Base URL:** `https://dxl.trellix.com`
-
-#### Tags
-
-- Data Exchange
-- Malware Detection
-- Reputation
-- Threat Intelligence
-
-#### Properties
-
-- [Documentation](https://docs.trellix.com/bundle/threat-intelligence-exchange-3.0.x-product-guide)
-- [S D Ks](https://github.com/opendxl/opendxl-tie-client-javascript)
-- [Postman Collection](collections/trellix-edr.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-edr.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/trellix-epo-saas.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-epo-saas.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Trellix IOC (Indicators of Compromise) API
-
-REST API interface for managing indicators of compromise within the Trellix security platform. Enables uploading, querying, and managing IOCs including file hashes, IP addresses, domains, and email addresses for threat detection and investigation.
-
-- **Human URL:** [https://docs.trellix.com/bundle/iocs_1-2-144_ug/page/UUID-d981cbd0-d535-dd8f-7cf8-a287bf077392.html](https://docs.trellix.com/bundle/iocs_1-2-144_ug/page/UUID-d981cbd0-d535-dd8f-7cf8-a287bf077392.html)
-- **Base URL:** `https://{hx-appliance}/hx/api/v3`
-
-#### Tags
-
-- Indicators of Compromise
-- Security Operations
-- Threat Detection
-- Threat Intelligence
-
-#### Properties
-
-- [Documentation](https://docs.trellix.com/bundle/iocs_1-2-144_ug/page/UUID-d981cbd0-d535-dd8f-7cf8-a287bf077392.html)
-- [API Reference](https://docs.trellix.com/bundle/iocs_1-2-144_ug/page/UUID-11acd4c1-f095-333a-c394-5bfbf0a69823.html)
-- [Postman Collection](collections/trellix-edr.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-edr.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/trellix-epo-saas.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-epo-saas.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Trellix Detection as a Service API
-
-API-driven malware detection service that leverages the Trellix Multi-Vector Virtual Execution (MVX) engine and multiple dynamic machine learning, AI, and correlation engines to analyze submitted files. Designed for integration into security operations workflows, SIEM systems, and custom web applications.
-
-- **Human URL:** [https://www.trellix.com/products/detection-as-a-service/](https://www.trellix.com/products/detection-as-a-service/)
-- **Base URL:** `https://feapi.marketplace.apps.fireeye.com`
-
-#### Tags
-
-- Cloud Security
-- File Analysis
-- Malware Detection
-- Threat Detection
-
-#### Properties
-
-- [Documentation](https://developer.manage.trellix.com/mvision/docs/uma)
-- [Postman Collection](collections/trellix-edr.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-edr.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/trellix-epo-saas.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-epo-saas.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Trellix API Explorer
-
-Interactive API documentation and testing tool for Trellix security products formerly under the FireEye brand. Provides a web-based interface for exploring and testing API endpoints across multiple Trellix product lines with regional endpoint support for US, EU, and AP data centers.
-
-- **Human URL:** [https://api-docs.us.fireeye.com/](https://api-docs.us.fireeye.com/)
-- **Base URL:** `https://api-docs.us.fireeye.com`
-
-#### Tags
-
-- API Explorer
-- Developer Tools
-- Documentation
-- Testing
-
-#### Properties
-
-- [Documentation](https://api-docs.us.fireeye.com/)
-- [Postman Collection](collections/trellix-edr.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-edr.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/trellix-epo-saas.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/trellix-epo-saas.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [LinkedIn](https://www.linkedin.com/company/trellixsecurity)
-- [Portal](https://www.trellix.com/)
-- [Developer  Portal](https://developer.manage.trellix.com/)
-- [Documentation](https://docs.trellix.com/)
-- [Authentication](https://developer.manage.trellix.com/mvision/docs/umam)
-- [Getting Started](https://developer.manage.trellix.com/mvision/docs/uma)
-- [Support](https://www.trellix.com/support/)
-- [Login](https://sso.trellix.com/)
-- [Sign Up](https://developer.manage.trellix.com/)
-- [Community](https://communitym.trellix.com/)
-- [Status Page](https://status.trellix.com/)
-- [Blog](https://www.trellix.com/blogs/)
-- [Privacy Policy](https://www.trellix.com/en-us/about/legal/privacy.html)
-- [Terms of Service](https://www.trellix.com/en-us/about/legal/terms-of-use.html)
-- [GitHub Organization](https://github.com/trellix-enterprise)
-- [GitHub Organization](https://github.com/opendxl)
-- [GitHub Organization](https://github.com/trellix-opensource)
-- [GitHub Organization](https://github.com/advanced-threat-research)
 - [Website](https://www.trellix.com/)
-- [Knowledge  Base](https://kcm.trellix.com/)
-- [Postman Collection](https://www.postman.com/bmarandel/trellix-api-gateway/documentation/d3e3gan/trellix-api-gateway) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Release Notes](https://docs.trellix.com/bundle/trellix-developer-portal-and-marketplace-release-notes)
-- [OpenAPI](openapi/trellix-edr-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [OpenAPI](openapi/trellix-epo-saas-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [JSON Schema](json-schema/trellix-threat-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/trellix-device-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](json-structure/trellix-threat-structure.json)
-- [JSON-LD](json-ld/trellix-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Spectral Rules](rules/trellix-spectral-rules.yml)
-- [Vocabulary](vocabulary/trellix-vocabulary.yml)
+- [Documentation](https://docs.trellix.com/)
+- [Getting started](https://developer.manage.trellix.com/mvision/docs/uma)
+- [Support](https://www.trellix.com/support/)
+- [Blog](https://www.trellix.com/blogs/)
+- [Terms of service](https://www.trellix.com/en-us/about/legal/terms-of-use.html)
+- [Privacy policy](https://www.trellix.com/en-us/about/legal/privacy.html)
+- [GitHub](https://github.com/trellix-enterprise)
+- [Status](https://status.trellix.com/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
-**URL:** https://apievangelist.com
+**Kin Score 41.8** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 56.9 |
+| Contract governance | 17.4 |
+| Operational transparency | 39.5 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 32.9 |
+
+**Agent readiness 22.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trellix/](https://apis.io/providers/trellix/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Trellix: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/trellix/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).

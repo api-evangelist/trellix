@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Trellix is a cybersecurity company that delivers comprehensive, open, and native extended detection and response (XDR) platform. The company provides threat detection, investigation, and response capabilities across endpoints, networks, data, and cloud environments.
+Trellix is a leading cybersecurity company offering a comprehensive, open, and native extended detection and response (XDR) platform. It delivers advanced threat detection, investigation, and response capabilities across endpoints, networks, data, and cloud environments, enabling organizations to protect their digital assets, detect sophisticated attacks, and automate remediation at scale.
 
 **Areas:** Cloud Security · Cybersecurity · Endpoint Security · Threat Detection · Threat Intelligence · XDR
 
@@ -74,7 +74,7 @@ Everything profiled for Trellix is published on APIs.io rather than in this repo
 
 ### APIs (27)
 
-- [Trellix ePO API](https://apis.io/apis/trellix/trellix-epo-api/) — McAfee ePolicy Orchestrator (ePO) REST API for centralized security management, policy enforcement, and reporting across the enterprise.
+- [Trellix ePO API](https://apis.io/apis/trellix/trellix-epo-api-2/) — McAfee ePolicy Orchestrator (ePO) REST API for centralized security management, policy enforcement, and reporting across the enterprise.
 - [Trellix ePO SaaS API](https://apis.io/apis/trellix/trellix-epo-saas-api/) — The Trellix ePO SaaS API provides cloud-based access to ePolicy Orchestrator management capabilities. It enables programmatic control of devices, events,…
 - [Trellix Insights API](https://apis.io/apis/trellix/trellix-insights-api/) — API for accessing threat intelligence, security analytics, and insights from the Trellix threat research platform. Provides investigation of indicators of…
 - [Trellix EDR API](https://apis.io/apis/trellix/trellix-edr-api/) — Endpoint Detection and Response API for advanced threat hunting, investigation, and automated response capabilities. The EDR API supports querying threat…
@@ -112,28 +112,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Trellix Agentic Access](https://apis.io/agentic-access/trellix/trellix-agentic-access/)
 
-#### JSON Schema (18)
+#### JSON Schema (26)
 
 The data models the API reads and writes.
 
+- [ActionHistoryEntry](https://apis.io/schemas/trellix/trellix-action-history-entry/)
 - [ActionHistoryEntry](https://apis.io/schemas/trellix/trellix-actionhistoryentry/)
+- [AffectedHost](https://apis.io/schemas/trellix/trellix-affected-host/)
 - [AffectedHost](https://apis.io/schemas/trellix/trellix-affectedhost/)
 - [Alert](https://apis.io/schemas/trellix/trellix-alert/)
 - [Detection](https://apis.io/schemas/trellix/trellix-detection/)
 - [Trellix Device](https://apis.io/schemas/trellix/trellix-device/)
 - [Event](https://apis.io/schemas/trellix/trellix-event/)
 - [Group](https://apis.io/schemas/trellix/trellix-group/)
+- [PaginationMeta](https://apis.io/schemas/trellix/trellix-pagination-meta/)
 - [PaginationMeta](https://apis.io/schemas/trellix/trellix-paginationmeta/)
 - [Query](https://apis.io/schemas/trellix/trellix-query/)
 - [Reaction](https://apis.io/schemas/trellix/trellix-reaction/)
+- [ReactionCreate](https://apis.io/schemas/trellix/trellix-reaction-create/)
 - [ReactionCreate](https://apis.io/schemas/trellix/trellix-reactioncreate/)
+- [ResponseAction](https://apis.io/schemas/trellix/trellix-response-action/)
+- [ResponseActionCreate](https://apis.io/schemas/trellix/trellix-response-action-create/)
 - [ResponseAction](https://apis.io/schemas/trellix/trellix-responseaction/)
 - [ResponseActionCreate](https://apis.io/schemas/trellix/trellix-responseactioncreate/)
 - [Search](https://apis.io/schemas/trellix/trellix-search/)
+- [SearchCreate](https://apis.io/schemas/trellix/trellix-search-create/)
 - [SearchCreate](https://apis.io/schemas/trellix/trellix-searchcreate/)
 - [Tag](https://apis.io/schemas/trellix/trellix-tag/)
+- [TagCreate](https://apis.io/schemas/trellix/trellix-tag-create/)
 - [TagCreate](https://apis.io/schemas/trellix/trellix-tagcreate/)
-- [Trellix Threat](https://apis.io/schemas/trellix/trellix-threat/)
+- …and 1 more published on APIs.io
 
 #### JSON Structure (2)
 
@@ -191,11 +199,12 @@ Postman and Open Collection request collections.
 - [Trellix EDR Action History Reactions API](https://apis.io/collections/trellix/postman-trellix-reactions-api/)
 - …and 3 more published on APIs.io
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Trellix — jsonschema rules](https://apis.io/rules/trellix/trellix-jsonschema-spectral-rules/)
+- [Trellix API Rules](https://apis.io/rules/trellix/trellix-rules/)
 - [Trellix API Rules](https://apis.io/rules/trellix/trellix-spectral-rules/)
 
 #### Security (2)
@@ -239,18 +248,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 41.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 41.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 56.9 |
+| Discoverability | 66.1 |
+| Contract quality | 63.9 |
 | Contract governance | 17.4 |
-| Operational transparency | 39.5 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 32.9 |
+| Access clarity | 31.9 |
 
-**Agent readiness 22.4** — agent-aware
+**Agent readiness 21.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -275,8 +284,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trellix/](https://apis.io/providers/trellix/).
 
